@@ -1,0 +1,67 @@
+__NOTOC__
+
+[[File:logo.png|缩略图|<math>C^3</math> Logo]]
+
+计算传播学是计算社会科学的重要分支。它主要关注人类传播行为的可计算性基础，以传播网络分析、传播文本挖掘、数据科学等为主要分析工具，（以非介入地方式）大规模地收集并分析人类传播行为数据，挖掘人类传播行为背后的模式和法则，分析模式背后的生成机制与基本原理，可以被广泛地应用于数据新闻和计算广告等场景，注重编程训练、数学建模、可计算思维。
+
+=='''欢迎访问计算传播百科！'''==
+
+* Before God we are all equally wise and equally foolish. Do not worry about your difficulties in Mathematics. I can assure you mine are still greater. ——Albert Einstein
+*  No one cares about what we think, the scholarly community only cares what we can demonstrate.  —— KKV. 1994:15.
+*  You can’t depend on your eyes when your imagination is out of focus. —— Mark Twain
+*  Through discipline comes freedom. — — Aristotle
+
+<big>'''游客须知'''</big>：注册本网站需发邮件至 <big>computational.communication@gmail.com</big> 
+
+ <div id="mf-home">
+
+
+
+计算传播百科致力于借助群体智慧，整理和编辑计算传播学相关内容，以更好地服务社区。如果您对编辑维基不熟悉，请猛击[http://zh.wikipedia.org/wiki/Wikipedia:%E6%96%B0%E6%89%8B%E5%85%A5%E9%96%80/%E7%B7%A8%E8%BC%AF 维基编辑指南]、数学公式和代码高亮使用方法见[[百科运维]]，[https://www.mediawiki.org/wiki/Help:Formatting 格式说明]。
+
+== 新页面推荐 ==
+[[分形网络]] - [[计算传播学]] - [[计算传播网]] - [[计算传播学实验中心]] - [[《数据新闻研究导引》]] - [[集智年会2016计算传播学分会]]
+
+== 分类总览 ==
+==='''传播网络 '''===
+[http://barabasi.com/networksciencebook/ Network Science Book] - [[分形网络]] - [[匹配生长随机几何图模型]] - [[注意力网络]] - [[流动网络]] - [[mobility network]] - [[Superhub]] -[[Degree Correlation]] - [[Preferential Return]] - [[social network]] - [[Collective Order]] - [[Complexity theory]] - [[ego network]] - [[OWS tweets]] - [[Network Resilience]]- [[Growing Networks with Preferential Linking]] - [[Weibo Repost Network]] - [[Github Research]] - [[Programming Language]] - [[双曲几何]] - [[社会演替理论]] - [[Neutral Theory]] - [[Heat Equation]] - [[Team Science]] - [[Fractal Scaling]] - [[DeepWalk]] - [[TaobaoResearch]]
+
+==='''文本挖掘'''===
+[[主题模型]] -  [[TF-IDF]] - [[情感分析]] - [[LIWC]]-[[Yoshikoder]] - [[NLP]]
+
+==='''模型算法'''===
+[[统计物理学]] - [[微分方程]] - [[主方程]] - [[率方程]] - [[Novelty and collective attention]] - [[Epidemic]] - [[mean field method]] - [[BA Model]] - [[Power Law]] - [[Allometric Laws]] - [[Probabilistic Graphical Models]] - [[Human Mobility]] - [[Kleiber's Law]] - [[Granger Causality]]
+
+==='''编程工具'''===
+[[python]] - [[R]] - [[PyCX]] - [[XGBoost]]-  [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings MediaWiki配置] -  [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ/zh-hans MediaWiki常见问题] - [[百科运维]] - [[Jupyter]] - [[Similarity distance]] - [[Python for data science]] - [[统计分析]]
+
+==='''数据新闻 & 计算广告'''===
+[[数据新闻]] - [[《数据新闻研究导引》]] - [[ggplot2]] - [[javascript]] - [[echarts]] - [[d3.js]] - [[processing]] - [[html5]] - [[tableau]] - [[Adobe Illustrator]] - [[After Effect]] - [[数据新闻工具列表]]
+
+[[搜索广告]] - [[展示广告]] - [[计算广告案例分析]]
+
+==='''开放数据'''===
+[[互联网数据]]-[[雅虎开放数据]]-[[斯坦福网络数据]] - [[Indiana Click Data]] - [[Twitter]] - [[Gdelt]] - [[Kaggle]]- [[International Trade Database]] - [[Pantheon biography data]] - [[社会调查数据]] - [[AddHealth]] - [[Google Bigquery]] - [[Ivory Coast Mobile Data]] - [[WikiLeaks]] - [[中国领导干部数据库]]
+
+==='''活动事件'''===
+[[集智年会2016计算传播学分会]] - [[计算传播学实验中心与中数媒介研究有限公司合作会议备忘录]] - [[SAGE资源库宣讲会]]
+
+==='''关于我们'''===
+[[计算传播学]] - [[计算传播网]] - [[计算传播学实验中心 ]] - [[如何平衡科研和生活]] - [[统一内心与世界]] - [[Discipline is Freedom]] - [[葛剑雄]] - [[计算社会科学]] - [[《计算传播学导论》]] - [[计算传播2016春季课程]] - [[计算新闻传播学]] - [[通勤班车]] - [[紫金楼]] - [[VPN]] - [[Screen Sharing]] - [[新闻地图]] - [[基于大数据分析的中国大学排行榜]] - [[纸牌屋]] - [[香港媒体]] - [[第一届“计算传播学”论坛]] - [[电视数据分析]] -- [[杨式太极拳]] - [[南京大学仙林校区]] -  [[南京大学鼓楼校区]] - [[南京大学双创示范基地]] -[[财务处]]-[[Teach Better]] - [[Reading Group]]
+
+
+-----
+
+==百科推荐==
+
+==='''阅读&写作'''===
+
+[[Science News]] -- [http://www.codecogs.com/latex/eqneditor.php codecogs] - [[scholar.glgoo.org]] - [[sci-hub.io]] - [http://www.gingersoftware.com/zh/grammarcheck# Ginger] - [[个人总结]] - [[番茄工作法]] - [[write a lot]] - [[华人如何得到尊重]] -[[施一公谈研究]] - [[施一公谈英语]]- [[Get tenure]] - [[Good Papers]] - [[通过另外一个空间的写作]] - [[勿忘初心 不负梦想]] - [[Wrong Professor]] - [[Growth from Failure]] - [[bibtex]] - [[鸟和青蛙]] - [[侦探和助手]] - [[外行与专家]] - [[Open Journals]]
+
+==='''公开课'''===
+[https://www.youtube.com/channel/UCBVCi5JbYmfG3q5MEuoWdOw Udacity@Youtube ]- [https://www.udacity.com/course/viewer#!/c-ud730 Deep Learning@Udacity by Google] -[https://www.udacity.com/course/progress#!/c-ud651 Data Analysis with R] - [https://www.udacity.com/course/progress#!/c-ud827 Intro to Descriptive Statistics] - [https://www.udacity.com/course/progress#!/c-ud507 Data Visualization and D3.js] - [https://pythonprogramming.net/data-analysis-tutorials/ Python Programming Tutorials]
+
+==='''实验室&研究者'''===
+[http://www.knowledgelab.org/ knowledgelab]  - [http://deim.urv.cat/~alephsys/index.html The Alephsys Lab] - [http://c2.ucdavis.edu/ C-Square lab]
+
+[https://miami.pure.elsevier.com/en/persons/chaoming-song  Chaoming Song] - [http://www.jenpan.com Jennifer Pan@Stanford] - [http://sociology.nju.edu.cn/teacher/zhengce/quanzhijiaoshou/2013/1023/408.html 梁莹] - [http://www.art.bnu.edu.cn/index.php?m=teachercon&id=372&aid=412&fid=472 张伦] - [http://robertmbond.org/ Robert Bond]
