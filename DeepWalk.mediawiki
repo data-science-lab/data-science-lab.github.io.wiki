@@ -1,0 +1,128 @@
+=Neural language model=
+Y. Bengio, R. Ducharme, P. Vincent. A neural probabilistic language model. Journal of Machine Learning Research, 3:1137-1155, 2003.<ref>Y. Bengio, R. Ducharme, P. Vincent. A neural probabilistic language model. Journal of Machine Learning Research, 3:1137-1155, 2003.</ref>
+
+=Word2Vec=
+ We propose two novel model architectures for computing continuous vector representations of words from very large data sets. The quality of these representations is measured in a word similarity task, and the results are compared to the previously best performing techniques based on different types of neural networks. We observe large improvements in accuracy at much lower computational cost, i.e. it takes less than a day to learn high quality word vectors from a 1.6 billion words data set. Furthermore, we show that these vectors provide state-of-the-art performance on our test set for measuring syntactic and semantic word similarities.
+
+https://arxiv.org/pdf/1301.3781v3.pdf
+
+The code is available at https://code.google.com/p/word2vec/
+
+Mikolov, T., Chen, K., Corrado, G., & Dean, J. (2013). Efficient estimation of word representations in vector space. Computer Science.<ref>Mikolov, T., Chen, K., Corrado, G., & Dean, J. (2013). Efficient estimation of word representations in vector space. Computer Science.</ref>
+
+=DeepWalk=
+
+Online Learning of Social Representations, Bryan Perozzi, Rami Al-Rfou, Steven Skiena https://arxiv.org/abs/1403.6652
+
+ We present DeepWalk, a novel approach for learning latent representations of vertices in a network. These latent representations encode social relations in a continuous vector space, which is easily exploited by statistical models. DeepWalk generalizes recent advancements in language modeling and unsupervised feature learning (or deep learning) from sequences of words to graphs. DeepWalk uses local information obtained from truncated random walks to learn latent representations by treating walks as the equivalent of sentences. We demonstrate DeepWalk’s latent representations on several multi-label network classification tasks for social networks such as BlogCatalog, Flickr, and YouTube. Our results show that DeepWalk outperforms challenging baselines which are allowed a global view of the network, especially in the presence of missing information. DeepWalk’s representations can provide F 1 scores up to 10% higher than competing methods when labeled data is sparse. In some experiments, DeepWalk’s representations are able to outperform all baseline methods while using 60% less training data. DeepWalk is also scalable. It is an online learning algorithm which builds useful incremental results, and is trivially parallelizable. These qualities make it suitable for a broad class of real world applications such as network classification, and anomaly detection.
+
+https://github.com/phanein/deepwalk
+
+http://www.perozzi.net/projects/deepwalk/
+
+https://pypi.python.org/pypi/deepwalk
+
+=Node2Vec=
+
+node2vec is an algorithmic framework for representational learning on graphs. Given any graph, it can learn continuous feature representations for the nodes, which can then be used for various downstream machine learning tasks.
+
+node2vec: Scalable Feature Learning for Networks. A. Grover, J. Leskovec. ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2016. <ref>node2vec: Scalable Feature Learning for Networks. A. Grover, J. Leskovec. ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2016. </ref>
+
+http://snap.stanford.edu/node2vec/
+
+https://github.com/aditya-grover/node2vec
+
+
+=Statistically Significant Detection of Linguistic Change=
+Vivek Kulkarni, Rami Al-Rfou, Bryan Perozzi, Steven Skiena
+24th International World Wide Web Conference (WWW '15) 
+
+We propose a new computational approach for tracking and
+detecting statistically significant linguistic shifts in the meaning
+and usage of words. Such linguistic shifts are especially
+prevalent on the Internet, where the rapid exchange of ideas
+can quickly change a word’s meaning. Our meta-analysis
+approach constructs property time series of word usage, and
+then uses statistically sound change point detection algorithms
+to identify significant linguistic shifts.
+We consider and analyze three approaches of increasing
+complexity to generate such linguistic property time series,
+the culmination of which uses distributional characteristics
+inferred from word co-occurrences. Using recently proposed
+deep neural language models, we first train vector representations
+of words for each time period. Second, we warp the
+vector spaces into one unified coordinate system. Finally, we
+construct a distance-based distributional time series for each
+word to track its linguistic displacement over time.
+We demonstrate that our approach is scalable by tracking
+linguistic change across years of micro-blogging using
+Twitter, a decade of product reviews using a corpus of movie
+reviews from Amazon, and a century of written books using
+the Google Book Ngrams. Our analysis reveals interesting
+patterns of language usage change commensurate with each
+medium
+
+
+=Text-Associated DeepWalk =
+
+Representation learning has shown its effectiveness
+in many tasks such as image classification and text
+mining. Network representation learning aims at
+learning distributed vector representation for each
+vertex in a network, which is also increasingly recognized
+as an important aspect for network analysis.
+Most network representation learning methods
+investigate network structures for learning. In
+reality, network vertices contain rich information
+(such as text), which cannot be well applied with
+algorithmic frameworks of typical representation
+learning methods. By proving that DeepWalk, a
+state-of-the-art network representation method, is
+actually equivalent to matrix factorization (MF), we
+propose text-associated DeepWalk (TADW). TADW
+incorporates text features of vertices into network
+representation learning under the framework
+of matrix factorization. We evaluate our method
+and various baseline methods by applying them
+to the task of multi-class classification of vertices.
+The experimental results show that, our method
+outperforms other baselines on all three datasets,
+especially when networks are noisy and training
+ratio is small. The source code of this paper
+can be obtained from https://github.com/
+albertyang33/TADW.
+
+
+IJCAI2015# Network Representation Learning with Rich Text Information 论文已经可以下载：http://t.cn/RAde94q ，代码公布在github上：http://t.cn/RAdeljQ 。本文提出综合利用网络结构与节点文本信息的网络表示模型Text-Associated DeepWalk (TADW)，显著提升了网络表示学习的能力。
+
+=Generative adversarial net, GAN=
+
+Goodfellow, I., Pougetabadie, J., Mirza, M., Xu, B., Wardefarley, D., & Ozair, S., et al. (2014). Generative adversarial nets. Advances in Neural Information Processing Systems, 2672-2680.<ref>Goodfellow, I., Pougetabadie, J., Mirza, M., Xu, B., Wardefarley, D., & Ozair, S., et al. (2014). Generative adversarial nets. Advances in Neural Information Processing Systems, 2672-2680.</ref>
+
+=multidimensional scaling=
+
+
+ @inproceedings{Perozzi:2014:DOL:2623330.2623732,
+ author = {Perozzi, Bryan and Al-Rfou, Rami and Skiena, Steven},
+ title = {DeepWalk: Online Learning of Social Representations},
+ booktitle = {Proceedings of the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+ series = {KDD '14},
+ year = {2014},
+ isbn = {978-1-4503-2956-9},
+ location = {New York, New York, USA},
+ pages = {701--710},
+ numpages = {10},
+ url = {http://doi.acm.org/10.1145/2623330.2623732},
+ doi = {10.1145/2623330.2623732},
+ acmid = {2623732},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {deep learning, latent representations, learning with partial labels, network classification, online learning, social networks},
+ }
+
+=References=
+
+Y. Bengio, R. Ducharme, P. Vincent. A neural probabilistic language model. Journal of Machine Learning Research, 3:1137-1155, 2003.
+↑ Mikolov, T., Chen, K., Corrado, G., & Dean, J. (2013). Efficient estimation of word representations in vector space. Computer Science.
+↑ node2vec: Scalable Feature Learning for Networks. A. Grover, J. Leskovec. ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2016.
+↑ Goodfellow, I., Pougetabadie, J., Mirza, M., Xu, B., Wardefarley, D., & Ozair, S., et al. (2014). Generative adversarial nets. Advances in Neural Information Processing Systems, 2672-2680.
