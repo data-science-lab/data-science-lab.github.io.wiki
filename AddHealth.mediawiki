@@ -1,0 +1,265 @@
+http://www.icpsr.umich.edu/icpsrweb/ICPSR/studies/21600?archive=ICPSR&q=21600
+
+
+=National Longitudinal Study of Adolescent to Adult Health (Add Health), 1994-2008 [Public Use] (ICPSR 21600)=
+**Principal Investigator(s): Harris, Kathleen Mullan, University of North Carolina-Chapel Hill; Udry, J. Richard, University of North Carolina-Chapel Hill
+
+===Summary:===
+
+The National Longitudinal Study of Adolescent to Adult Health (Add Health), 1994-2008 [Public Use] is a longitudinal study of a nationally representative sample of adolescents in grades 7-12 in the United States during the 1994-1995 school year. The Add Health cohort has been followed into young adulthood with four in-home interviews, the most recent in 2008, when the sample was aged 24-32. Add Health combines longitudinal survey data on respondents' social, economic, psychological, and physical well-being with contextual data on the famil... (more info)
+
+Access Notes These data are freely available.
+
+==Dataset(s)==
+WARNING: Because this study has many datasets, the download all files option has been suppressed, and you will need to download one dataset at a time.
+
+WARNING: This study is over 150MB in size and may take several minutes to download on a typical internet connection.
+
+DS0:  Study-Level Files
+Documentation:Documentation.pdf   
+
+DS1:  Wave I: In-Home Questionnaire, Public Use Sample - Download All Files (252.4 MB) large dataset
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS2:  Wave I: Public Use Contextual Database - Download All Files (7.6 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS3:  Wave I: Network Variables - Download All Files (84.5 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS4:  Wave I: Public Use Grand Sample Weights - Download All Files (3.2 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS5:  Wave II: In-Home Questionnaire, Public Use Sample - Download All Files (159.9 MB) large dataset
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS6:  Wave II: Public Use Contextual Database - Download All Files (6.3 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS7:  Wave II: Public Use Grand Sample Weights - Download All Files (3 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS8:  Wave III: In-Home Questionnaire, Public Use Sample - Download All Files (127.6 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+DS9:  Wave III: In-Home Questionnaire, Public Use Sample (Section 17: Relationships) - Download All Files (5.8 MB)
+Documentation:Codebook/Questionnaire.pdf    Frequencies.pdf   
+Download:SAS    SPSS    Stata    R    ASCII    Excel/TSV 
+ASCII + SAS Setup    SPSS Setup    Stata Setup   
+
+
+31 datasets total. View all.
+
+Study Description
+Citation
+
+Harris, Kathleen Mullan, and J. Richard Udry. National Longitudinal Study of Adolescent to Adult Health (Add Health), 1994-2008 [Public Use]. ICPSR21600-v16. Chapel Hill, NC: Carolina Population Center, University of North Carolina-Chapel Hill/Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributors], 2015-11-09. http://doi.org/10.3886/ICPSR21600.v16
+
+Persistent URL: http://doi.org/10.3886/ICPSR21600.v16
+
+Export Citation:
+
+RIS (generic format for RefWorks, EndNote, etc.)
+EndNote XML (EndNote X4.0.1 or higher)
+Funding
+
+This study was funded by:
+
+United States Department of Health and Human Services. National Institutes of Health. Eunice Kennedy Shriver National Institute of Child Health and Human Development (P01-HD31921)
+United States Department of Health and Human Services. National Institutes of Health. National Cancer Institute
+United States Department of Health and Human Services. National Institutes of Health. National Institute on Alcohol Abuse and Alcoholism
+United States Department of Health and Human Services. National Institutes of Health. National Institute on Deafness and Other Communication Disorders
+United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse
+United States Department of Health and Human Services. National Institutes of Health. National Institute of General Medical Sciences
+United States Department of Health and Human Services. National Institutes of Health. National Institute of Mental Health
+United States Department of Health and Human Services. National Institutes of Health. National Institute of Nursing Research
+United States Department of Health and Human Services. National Institutes of Health. Office of AIDS Research
+United States Department of Health and Human Services. National Institutes of Health. Office of Behavioral and Social Sciences Research
+United States Department of Health and Human Services. National Institutes of Health. Office of Research on Women's Health
+United States Department of Health and Human Services. Office of Public Health and Science. Office of Population Affairs
+United States Department of Health and Human Services. Centers for Disease Control and Prevention. National Center for Health Statistics
+United States Department of Health and Human Services. Centers for Disease Control and Prevention. Office of Minority Health
+United States Department of Health and Human Services. Office of Public Health and Science. Office of Minority Health
+United States Department of Health and Human Services. Office of the Assistant Secretary for Planning and Evaluation
+National Science Foundation
+Scope of Study
+
+Subject Terms:   academic achievement, adolescents, alcohol consumption, biomarkers, birth control, classroom environment, dating (social), diabetes, drinking behavior, drug use, eating habits, educational environment, families, family planning, family relationships, family structure, friendships, health, health behavior, health care access, health status, household composition, interpersonal relations, living arrangements, marriage, neighborhood characteristics, neighborhoods, parent child relationship, parental attitudes, parental influence, physical characteristics, physical condition, physical fitness, physical limitations, public assistance programs, religious behavior, religious beliefs, reproductive history, school attendance, self concept, self esteem, sexual attitudes, sexual behavior, smoking, social environment, social networks, tobacco use, violence, welfare services
+
+Geographic Coverage:   United States
+
+Time Period:  
+
+1994--2008
+Date of Collection:  
+
+1994-09--1995-12
+1996-04--1996-08
+2001-07--2002-04
+2007-04--2009-02
+Unit of Observation:   Individual
+
+Universe:   Adolescents in grades 7 through 12 during the 1994-1995 school year. Respondents were geographically located in the United States.
+
+Data Types:   survey data
+
+Data Collection Notes:
+
+This collection has been minimally processed. ICPSR has produced its full product suite (SPSS, SAS, and Stata data files, setup files, ASCII data files, an R data file, and PDF variable frequencies) using the deposited SPSS data files in the condition they were received. This collection will be fully curated and updated at a later time.
+
+The current release represents a full collection update. All data and documentation files have been resupplied by the Principal Investigators. ICPSR has revised dataset names and numbers to better reflect the organization of the collection by study wave. Users should be aware that previous version history notes do not apply to the current organization of the datasets.
+
+Wave I and Wave II field work was conducted by the National Opinion Research Center at the University of Chicago.
+
+Wave III and Wave IV field work was conducted by the Research Triangle Institute.
+
+Additional information on the National Longitudinal Study of Adolescent to Adult Health (Add Health) series can be found on the Add Health Web site.
+
+Methodology
+
+Sample:  
+
+Wave I: The Stage 1 school sample was a stratified, random sample of all high schools in the United States. A school was eligible for the sample if it included an 11th grade and had a minimum enrollment of 30 students. A feeder school -- a school that sent graduates to the high school and that included a 7th grade -- was also recruited from the community. The Stage 2 in-home sample of 27,000 adolescents consisted of a core sample from each community, plus selected special over samples. Eligibility for over samples was determined by an adolescent's responses on the in-school questionnaire. Adolescents could qualify for more than one sample. In addition, parents were asked to complete a questionnaire about family and relationships.
+Wave II: The Wave II in-home interview sample was the same as the Wave I in-home interview sample, with a few exceptions (please see the Add Health Study Design page for details). In addition, school administrators were contacted by telephone to update school information, and information about neighborhoods/communities was gathered from a variety of previously published databases.
+Wave III: The in-home Wave III sample consists of Wave I respondents who could be located and re-interviewed six years later. Wave III also collected High School Transcript Release Forms as well as samples of urine and saliva.
+Wave IV: All original Wave I in-home respondents were eligible for in-home interviews at Wave IV. Wave IV also included collection of blood pressure readings, anthropometric measurements, saliva, and blood from all consenting respondents.
+Time Method:   Longitudinal: Panel
+
+Weight:  
+
+The data files are not weighted. However, the collection features a number of weight variables contained within the following datasets:
+
+DS4: Wave I: Public Use Grand Sample Weights
+DS7: Wave II: Public Use Grand Sample Weights
+DS18: Wave III: Public Use Education Data Weights
+DS19: Wave III: Add Health School Weights
+DS21: Wave III: Public In-Home Weights
+DS31: Wave IV: Public Use Weights
+For additional information on the application of weights for data analysis, please see the Guidelines for Analyzing Add Health Data.
+
+Mode of Data Collection:   audio computer-assisted self interview (ACASI), computer-assisted personal interview (CAPI), computer-assisted self interview (CASI), face-to-face interview, paper and pencil interview (PAPI)
+
+Response Rates:  
+
+Response rates for each wave were as follows:
+
+Wave I: 79 percent
+Wave II: 88.6 percent
+Wave III: 77.4 percent
+Wave IV: 80.3 percent
+Version(s)
+
+Original ICPSR Release:   2008-08-04
+
+Version History:
+
+2015-11-09 All data and documentation files were resupplied by the Principal Investigators, and the collection has been updated to include the most recently deposited files. Dataset names and numbers have been revised to better reflect the organization of the collection by study wave. All previous version history notes no longer apply to the current organization of the datasets.
+2014-05-14 AID Variable was truncated for one observation in Part 29. Datasets updated to correct error.
+2013-11-07 Addition of part 32: Wave IV, Public Use Biomarker data, Lipids Data.
+2013-03-08 Part 31 was updated following a resupply of the data by the Principal Investigators. Specifically, additional variables added to the data file, and CRP and EBV values have been recalculated, resulting in minimal changes to the data. The associated documentation and codebook files were also updated. Finally, a user guide describing measures of inflammation and immune function for Part 31 was also added.
+2012-11-02 Documentation files that contain information on how to correct for design effects associated parts 2, 21, 22, and 29 were added.
+2012-11-01 Part 30 was updated, including the associated codebook and a documentation file supplied by the principal investigators that details how glucose homeostasis was measured. Further, documentation files containing information on how to correct for design effects in the public-use datasets have been added for parts 2, 21, 22, and 29. Finally, the documentation file titled "21600-0029-Report-MULTI.pdf" has been removed from parts 2 and 22, since this documentation only applies to part 29.
+2012-09-12 Two documentation files, namely the Wave III In-Home Questionnaire Codebook, along with the Wave III In-Home Questionnaire, Data Collection Instrument and User Guide (which is a single composite file), have been updated for part 12.
+2012-05-08 CRP and EBV Test restul data has been added to the study as Part 31. New updated data has replaced the existing Part 23 data. The documentation for Part 23 has been updated.
+2012-02-23 Glucose data was added.
+2012-02-06 An error was discovered in a few variables for part 23, so the data and documentation was updated.
+2012-01-23 An additional documentation file about W4 weights was added to pt29
+2011-12-14 An error was discovered in one variable for part 23, so the data and documentation was updated. A page of additional documentation was also added to the existing doc file for part 29.
+2011-11-28 Updated weight dataset and added/updated weight documentation.
+2011-03-18 Part 13 was removed because it contains weights that have been superseded by Parts 21 and 22. Wave 4 data was added as Parts 23 through 29.
+2010-05-04 Documentation files have been added/revised for Parts 2, 21, and 22.
+2010-04-09 The Grand Sample Weight files were revised so that there is now a separate weight file for each wave.
+2009-03-11 The title to Part 2 was changed. In addition, value labels were corrected to Parts 3, 7, 8, 9, and 10. The corrections addressed an issue caused by brackets in the values labels.
+2009-02-23 An incorrect variable label in the Wave II public use data was corrected. New documentation and data files were generated with the corrected variable label.
+2008-10-31 Three new public-use datasets have been added (datasets 18, 19, and 20).
+2008-08-19 Descriptive content has been added to the metadata record.
+Related Publications (?)
+List all ~5443 citations associated with this study
+Search the citations in this study
+
+  GO
+Most Recent Publications
+
+2016 Allen, C.D.,  McNeely, C.A.,  Orme, J.G. . Self-rated health across race, ethnicity, and immigration status for US adolescents and young adults. Journal of Adolescent Health. 58, (1), 47-56.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Alleyne-Green, Binta,  Grinnell-Davis, Claudette,  Clark, Trenette T.,  Quinn, Camille R.,  Cryer, Qiana R. Father involvement, dating violence, and sexual risk behaviors among a national sample of adolescent females. Journal of Interpersonal Violence. 31, (5), 810-830.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Alonzo, D.,  Conway, A.,  Modrek, A.S. . Latino suicidal adolescent psychosocial service utilization: The role of mood fluctuations and inattention. Journal of Affective Disorders. 190, 616-622.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Beaver, K.M.,  Schwartz, J.A.,  Barnes, J.C.,  Nedelec, J.L.,  Wright, J.P.,  Boutwell, B.B.,  Connolly, E.J. . Genetic and environmental influences on being expelled and suspended from school. Personality and Individual Differences. 90, (1), 214-218.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Beaver, Kevin M.,  Schwartz, Joseph A.,  Connolly, Eric J.,  Said Al-Ghamdi, Mohammed,  Kobeisy, Ahmed Nezar,  Barnes, J. C.,  Boutwell, Brian B. Intelligence and early life mortality: Findings from a longitudinal sample of youth. Death Studies.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Berger, A.T.,  Khan, M.R.,  Cleland, C.M. . Racial differences in the longitudinal associations between adolescent inhalant use and young adulthood STI risk. Journal of Substance Use. 21, (1), 14-21.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Boccio, Cashen M.,  Beaver, Kevin M. The influence of nonshared environmental factors on number and word recall test performance. Personality and Individual Differences. 92, 46-51.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Childs, Kristina K.,  Davidson, Megan,  Potter, Roberto Hugh,  Rosky, Jeffrey W. Exploring the structure of adolescent problem behaviors and the associated adult outcomes. Deviant Behavior. 37, (1), 95-113.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Dunn, Erin C.,  Busso, Daniel S.,  Raffeld, Miriam R.,  Smoller, Jordan W.,  Nelson, Charles A.,  Doyle, Alysa E.,  Luk, Gigi . Does developmental timing of exposure to child maltreatment predict memory performance in adulthood? Results from a large, population-based sample. Child Abuse and Neglect.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+2016 Eagleton, S.G.,  Williams, A.L.,  Merten, M.J. . Perceived behavioral autonomy and trajectories of depressive symptoms from adolescence to adulthood. Journal of Child and Family Studies. 25, (1), 198-211.
+Full Text Options: DOI Worldcat	Google Scholar	
+Export Options: RIS/EndNote
+Variables
+List all 9240 variables in this study
+Search the variables in this study
+
+
+GO
+Instructional Resources
+Instructional guides that utilize this dataset are available:
+
+Gender and Racial Differences in Teens' Attitudes about Sexuality: A Data-Driven Learning Guide - Inter-university Consortium for Political and Social Research
+
+Misery does not love company: Network selection mechanisms and depression homophily -
+
+Is Beauty Skin Deep? Intellectual and Physical Homogamy Among Young Couples -
+
+Utilities
+Metadata Exports
+
+Citations exports are provided above.
+Export Study-level metadata (does not include variable-level metadata)
+
+DDI Codebook or DDI Lifecycle
+
+Dublin Core
+
+MARC21 XML
+
+If you're looking for collection-level metadata rather than an individual metadata record, please visit our Metadata Records page.
+
+Download Statistics
+
+View Usage of this Study
+Contact | About ICPSR | Privacy | Careers
+Check us out on Facebook  Check out our Twitter Feed  Check us out on YouTube  Check us out on Slideshare  Check us out on google+  Check us out on LinkedIn
+The Inter-university Consortium for Political and Social Research is part of the Institute for Social Research at the University of Michigan
+
+Report a problem
