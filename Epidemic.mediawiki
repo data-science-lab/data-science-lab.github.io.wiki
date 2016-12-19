@@ -104,5 +104,6 @@ plt.show()
 The Internet has a very complex connectivity recently modeled by the class of scale-free networks. This feature, which appears to be very efficient for a communications network, favors at the same time the spreading of computer viruses. We analyze real data from computer virus infections and find the average lifetime and persistence of viral strains on the Internet. '''<big>We define a dynamical model for the spreading of infections on scale-free networks, finding the absence of an epidemic threshold and its associated critical behavior.</big>''' This new epidemiological framework rationalizes data of computer viruses and could help in the understanding of other spreading phenomena on communication and social networks.
 
 =参考文献=
+
 - Pastor-Satorras, R. & Vespignani, A. Epidemic spreading in scale-free networks. Phys. Rev. Lett. 86, 3200 (2001). pdf
 - Tizzoni M, Sun K, Benusiglio D, et al. The Scaling of Human Contacts and Epidemic Processes in Metapopulation Networks[J]. Scientific reports, 2015, 5. pdf
