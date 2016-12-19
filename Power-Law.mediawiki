@@ -1,0 +1,16 @@
+[[File:Snip20160404_33.png|800px]]
+
+http://arxiv.org/pdf/0706.1062v2.pdf <ref>A. Clauset, C.R. Shalizi, and M.E.J. Newman, "Power-law distributions in empirical data" SIAM Review 51(4), 661-703 (2009)</ref>
+
+[[:File:A. Clauset, C.R. Shalizi, and M.E.J. Newman, "Power-law distributions in empirical data" SIAM Review 51(4), 661-703 (2009).pdf]]
+
+=powerlaw: A Python Package for Analysis of Heavy-Tailed Distributions=
+
+Jeff Alstott , Ed Bullmore, Dietmar Plenz powerlaw: A Python Package for Analysis of Heavy-Tailed Distributions. Plos One 2014. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085777 <ref>Jeff Alstott , Ed Bullmore, Dietmar Plenz powerlaw: A Python Package for Analysis of Heavy-Tailed Distributions. January 29, 2014 http://dx.doi.org/10.1371/journal.pone.0085777</ref>
+
+
+http://nbviewer.jupyter.org/github/jeffalstott/powerlaw/blob/master/manuscript/Manuscript_Code.ipynb
+
+=参考文献=
+* A. Clauset, C.R. Shalizi, and M.E.J. Newman, "Power-law distributions in empirical data" SIAM Review 51(4), 661-703 (2009)
+* Jeff Alstott , Ed Bullmore, Dietmar Plenz powerlaw: A Python Package for Analysis of Heavy-Tailed Distributions. January 29, 2014 http://dx.doi.org/10.1371/journal.pone.0085777
