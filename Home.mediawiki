@@ -16,7 +16,7 @@ __NOTOC__
 计算传播百科致力于借助群体智慧，整理和编辑计算传播学相关内容，以更好地服务社区。如果您对编辑维基不熟悉，请猛击[http://zh.wikipedia.org/wiki/Wikipedia:%E6%96%B0%E6%89%8B%E5%85%A5%E9%96%80/%E7%B7%A8%E8%BC%AF 维基编辑指南]、数学公式和代码高亮使用方法见[[百科运维]]，[https://www.mediawiki.org/wiki/Help:Formatting 格式说明]。
 
 == 新页面推荐 ==
-[[Reading Group]]
+[[Reading Group]] - [[figures]]
 
 == 分类总览 ==
 ==='''传播网络 '''===
