@@ -1,3 +1,4 @@
+# [[From old wars to new wars and global terrorism]] Johnson, N., Spagat, M., Restrepo, J., Bohorquez, J., Suarez, N., & Restrepo, E., et al. (2005). Nature
 # [[Fundamental structures of dynamic social networks]]. Vedran Sekara, Arkadiusz Stopczynskia, and Sune Lehmann, 2016. PNAS  doi:10.1073/pnas.1602803113
 # [[A network framework of cultural history]]. Maximilian Schich,* Chaoming Song, Yong-Yeol Ahn, Alexander Mirsky, Mauro Martino, Albert-László Barabási, Dirk Helbing. 2014. 345: 6196 Science
 # González MC, Hidalgo CA, Barabási AL (2008) [[Understanding individual human mobility patterns]]. Nature 453(7196):779–782.
