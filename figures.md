@@ -1,0 +1,1 @@
+All the figures used in this wiki should be listed here.
