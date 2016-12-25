@@ -5,4 +5,13 @@ Many collective human activities, including violence, have been shown to exhibit
     *E = mc<sup>2</sup>*
 ```
 
+
+
  *E = mc<sup>2</sup>*
+
+
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+
+
+$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
+\\(x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\\)
