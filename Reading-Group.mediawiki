@@ -1,0 +1,8 @@
+# [[Fundamental structures of dynamic social networks]]. Vedran Sekara, Arkadiusz Stopczynskia, and Sune Lehmann, 2016. PNAS  doi:10.1073/pnas.1602803113
+# [[A network framework of cultural history]]. Maximilian Schich,* Chaoming Song, Yong-Yeol Ahn, Alexander Mirsky, Mauro Martino, Albert-László Barabási, Dirk Helbing. 2014. 345: 6196 Science
+# González MC, Hidalgo CA, Barabási AL (2008) [[Understanding individual human mobility patterns]]. Nature 453(7196):779–782.
+# Song C, Qu Z, Blumm N, Barabási AL (2010) [[Limits of predictability in human mobility]]. Science 327(5968):1018–1021.
+# Xudong Cao (2014) [[A practical theory for designing very deep convolutional neural networks]]. Unpublished.
+# Guimera, Roger, Brian Uzzi, Jarrett Spiro, and Luis A. Nunes Amaral. [[Team Assembly Mechanisms Determine Collaboration Network Structure and Team Performance]], Science, 2005, 308:697-702.
+# Jean, N., Burke, M., Xie, M., Davis, W. M., Lobell, D. B., & Ermon, S. (2016). [[Combining satellite imagery and machine learning to predict poverty]]. Science, 353(6301), 790-794.
+# Wang, W., Kennedy, R., Lazer, D., & Ramakrishnan, N. (2016). [[Growing pains for global monitoring of societal events]]. Science, 353(6307), 1502-1503. doi: 10.1126/science.aaf6758
