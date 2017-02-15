@@ -49,7 +49,7 @@ __NOTOC__
 
 ==='''阅读&写作'''===
 
-[[Science News]] -- [http://www.codecogs.com/latex/eqneditor.php codecogs] - [[scholar.glgoo.org]] - [[sci-hub.io]] - [http://www.gingersoftware.com/zh/grammarcheck# Ginger] - [[个人总结]] - [[番茄工作法]] - [[write a lot]] - [[华人如何得到尊重]] -[[施一公谈研究]] - [[施一公谈英语]]- [[Get tenure]] - [[Good Papers]] - [[通过另外一个空间的写作]] - [[勿忘初心 不负梦想]] - [[Wrong Professor]] - [[Growth from Failure]] - [[bibtex]] - [[鸟和青蛙]] - [[侦探和助手]] - [[外行与专家]] - [[Open Journals]]
+[[Science News]] -- [http://www.codecogs.com/latex/eqneditor.php codecogs] - [[scholar.glgoo.org]] - [[sci-hub.io]] - [http://www.gingersoftware.com/zh/grammarcheck# Ginger] - [[个人总结]] - [[番茄工作法]] - [[write a lot]] - [[华人如何得到尊重]] -[[施一公谈研究]] - [[施一公谈英语]]- [[Get tenure]] - [[Good Papers]] - [[通过另外一个空间的写作]] - [[勿忘初心 不负梦想]] - [[Wrong Professor]] - [[Growth from Failure]] - [[bibtex]] - [[鸟和青蛙]] - [[侦探和助手]] - [[外行与专家]] - [[Open Journals]] - [[自律让你自由]]
 
 ==='''公开课'''===
 [https://www.youtube.com/channel/UCBVCi5JbYmfG3q5MEuoWdOw Udacity@Youtube ]- [https://www.udacity.com/course/viewer#!/c-ud730 Deep Learning@Udacity by Google] -[https://www.udacity.com/course/progress#!/c-ud651 Data Analysis with R] - [https://www.udacity.com/course/progress#!/c-ud827 Intro to Descriptive Statistics] - [https://www.udacity.com/course/progress#!/c-ud507 Data Visualization and D3.js] - [https://pythonprogramming.net/data-analysis-tutorials/ Python Programming Tutorials]
