@@ -1,0 +1,17 @@
+-----------------
+    from flownetwork import flownetwork as fn
+    import networkx as nx
+
+print fn.__version__
+
+help(fn.constructFlowNetwork)
+
+demo = fn.attention_data
+
+gd = fn.constructFlowNetwork(demo)
+
+nx.draw(gd, with_labels = True)
+
+fn.flowDistanceFromSource(gd)
+
+fn.networkDissipate(gd)
