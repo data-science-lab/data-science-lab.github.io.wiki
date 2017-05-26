@@ -1,4 +1,5 @@
     from flownetwork import flownetwork as fn
+
     import networkx as nx
 
 print fn.__version__
