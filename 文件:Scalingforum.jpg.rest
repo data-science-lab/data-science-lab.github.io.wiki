@@ -1,4 +1,3 @@
------------------
     from flownetwork import flownetwork as fn
     import networkx as nx
 
